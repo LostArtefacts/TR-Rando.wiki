@@ -2,7 +2,7 @@ Describe zones here!!!
 
 # The Great Wall
 
-**Stone Dragon**
+### **Stone Dragon**
 
 Starting Area -> First door
 
