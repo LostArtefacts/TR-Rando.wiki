@@ -18,11 +18,11 @@ Describe zones here!!!
 
 ## Bartoli's Hideout
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Ambush room (near fence)
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Block -> Chandelier room
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Detonator hut -> End
 
 ## Opera House
 
