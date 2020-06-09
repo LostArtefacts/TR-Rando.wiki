@@ -50,7 +50,7 @@ Describe zones here!!!
 
 ## 40 Fathoms
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Before trapdoor
 
 ![](https://www.speedrun.com/themes/tr2/2nd.png) 
 
