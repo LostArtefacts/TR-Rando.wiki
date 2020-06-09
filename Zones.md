@@ -10,6 +10,6 @@ Starting Area -> First door
 
 Outside Wall -> Block inside second Guardhouse
 
-**Gold Dragon**
+**Gold Dragon** ![](https://www.speedrun.com/themes/tr2/1st.png)
 
 Flying blades -> End
