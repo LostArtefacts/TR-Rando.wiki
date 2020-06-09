@@ -2,7 +2,7 @@ Describe zones here!!!
 
 ## The Great Wall
 
-![](https://www.speedrun.com/themes/tr2/3rd.png)
+![](https://www.speedrun.com/themes/tr2/3rd.png) **Stone Dragon**
 
 Starting Area -> First door
 
