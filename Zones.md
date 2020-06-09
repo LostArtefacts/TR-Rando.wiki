@@ -4,17 +4,17 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Starting Area -> First door
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) Outside Wall -> Block inside second Guardhouse
+![](https://www.speedrun.com/themes/tr2/2nd.png) Outside Wall -> Block inside second guardhouse
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Flying blades -> End
 
 ## Venice
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> floodgate
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Left side after floodgate
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Right side after floodgate
 
 ## Bartoli's Hideout
 
@@ -26,7 +26,7 @@ Describe zones here!!!
 
 ## Opera House
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Dome
 
 ![](https://www.speedrun.com/themes/tr2/2nd.png) 
 
@@ -34,15 +34,15 @@ Describe zones here!!!
 
 ## Offshore Rig
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Yellow key card door
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Yellow key card door -> Red key card door
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Red key card door -> End
 
 ## Diving Area
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Blue Key card door
 
 ![](https://www.speedrun.com/themes/tr2/2nd.png) 
 
