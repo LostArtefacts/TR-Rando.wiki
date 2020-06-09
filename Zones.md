@@ -28,7 +28,7 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Dome
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) Stage Area and rooms
+![](https://www.speedrun.com/themes/tr2/2nd.png) Dome, Stage Area and rooms
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Both Crate Areas
 
