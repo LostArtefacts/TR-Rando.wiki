@@ -52,25 +52,25 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Trapdoor
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Trapdoor -> Second Drop
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Second Drop -> End
 
 ## Wreck of the Maria Doria
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Before engine room
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Underwater lever -> bridge
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Trapdoor -> last area
 
 ## Living Quarters
 
-![](https://www.speedrun.com/themes/tr2/3rd.png) 
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Trapdoor
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Trapdoor -> Last area with blue floor
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) End
 
 ## The Deck
 
