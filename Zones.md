@@ -44,9 +44,9 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Blue Key card door
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) 
+![](https://www.speedrun.com/themes/tr2/2nd.png) Blue Key card door -> Red key card door
 
-![](https://www.speedrun.com/themes/tr2/1st.png)
+![](https://www.speedrun.com/themes/tr2/1st.png) Flamethrower room -> End
 
 ## 40 Fathoms
 
@@ -60,9 +60,9 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Before engine room
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) Underwater lever -> bridge
+![](https://www.speedrun.com/themes/tr2/2nd.png) Underwater lever -> Bridge
 
-![](https://www.speedrun.com/themes/tr2/1st.png) Trapdoor -> last area
+![](https://www.speedrun.com/themes/tr2/1st.png) Bridge Trapdoor -> End
 
 ## Living Quarters
 
