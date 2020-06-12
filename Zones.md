@@ -76,6 +76,6 @@ Describe zones here!!!
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Dev intended Start -> Block leading to huge water area
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) Huge Water area -> Upper Deck
+![](https://www.speedrun.com/themes/tr2/2nd.png) Huge Water area & left pathway -> Upper Deck
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Upper deck
