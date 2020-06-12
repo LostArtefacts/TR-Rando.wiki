@@ -79,3 +79,11 @@ Describe zones here!!!
 ![](https://www.speedrun.com/themes/tr2/2nd.png) Huge Water area & left pathway -> Upper Deck
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Upper deck
+
+## Temple of Xian
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> First tiger area
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Inside Temple & Spider Area
+
+![](https://www.speedrun.com/themes/tr2/1st.png) Launch pads / Dragon room
