@@ -17,6 +17,8 @@ Each Zone file follows the following Key-Value Pair structure:
 12. Quest Item 2 Zone
 13. onwards - General Item Zones (used for item limiting, e.g. Items are dispersed "evenly" around a level)
 
+For each of the above indices that apply to a chosen level, a set of room numbers may be specified.
+
 ## The Great Wall
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Starting Area -> First door
