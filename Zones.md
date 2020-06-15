@@ -1,4 +1,21 @@
-Describe zones here!!!
+Zones are a set of rooms. Any locations that belong in any rooms of the Zone are a part of that Zone. This is to ensure a sense of progression with secrets (they are ordered) and to stop softlocks with Key item randomization (Key is placed beyond it's use-point).
+
+Each Zone file follows the following Key-Value Pair structure:
+
+0. Stone Secret Zone
+1. Jade Secret Zone
+2. Gold Secret Zone
+3. Key Item 1 Zone
+4. Key Item 2 Zone
+5. Key Item 3 Zone
+6. Key Item 4 Zone
+7. Puzzle Item 1 Zone
+8. Puzzle Item 2 Zone
+9. Puzzle Item 3 Zone
+10. Puzzle Item 4 Zone
+11. Quest Item 1 Zone
+12. Quest Item 2 Zone
+13. onwards - General Item Zones (used for item limiting, e.g. Items are dispersed "evenly" around a level)
 
 ## The Great Wall
 
