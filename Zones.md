@@ -130,3 +130,11 @@ For each of the above indices that apply to a chosen level, a set of room number
 ![](https://www.speedrun.com/themes/tr2/2nd.png) Inside Temple & Spider Area
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Launch pads / Dragon room
+
+## Floating Islands
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Cracker doors
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Cracker doors -> Lava Area
+
+![](https://www.speedrun.com/themes/tr2/1st.png) Above Hell in a cell room -> End
