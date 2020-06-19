@@ -115,6 +115,14 @@ For each of the above indices that apply to a chosen level, a set of room number
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) After door opening near boulder -> End
 
+## Ice Palace
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Top platform above spikes
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Spike Pit / Gong pickup area / Before Gong drop
+
+![](https://www.speedrun.com/themes/tr2/1st.png) Chicken Room
+
 ## Temple of Xian
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> First tiger area
