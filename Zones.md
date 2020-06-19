@@ -146,3 +146,7 @@ For each of the above indices that apply to a chosen level, a set of room number
 ![](https://www.speedrun.com/themes/tr2/2nd.png) Dragon Room
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Dragon Door -> End
+
+## Home Sweet Home
+
+Good luck :)
