@@ -99,6 +99,14 @@ For each of the above indices that apply to a chosen level, a set of room number
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Upper deck
 
+## Tibetan Foothills
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Hut
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Skidoo -> Before Hut Lever door
+
+![](https://www.speedrun.com/themes/tr2/1st.png) After Hut lever door -> End
+
 ## Temple of Xian
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> First tiger area
