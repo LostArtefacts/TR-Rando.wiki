@@ -138,3 +138,11 @@ For each of the above indices that apply to a chosen level, a set of room number
 ![](https://www.speedrun.com/themes/tr2/2nd.png) Cracker doors -> Lava Area
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) Above Hell in a cell room -> End
+
+## Dragon's Lair
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Cracker door
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Dragon Room
+
+![](https://www.speedrun.com/themes/tr2/1st.png) Dragon Door -> End
