@@ -107,6 +107,14 @@ For each of the above indices that apply to a chosen level, a set of room number
 
 ![](https://www.speedrun.com/themes/tr2/1st.png) After Hut lever door -> End
 
+## Catacombs of the Talion
+
+![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> Before drop
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) 
+
+![](https://www.speedrun.com/themes/tr2/1st.png) 
+
 ## Temple of Xian
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Start -> First tiger area
