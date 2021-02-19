@@ -19,7 +19,7 @@ Each Zone file follows the following Key-Value Pair structure:
 
 For each of the above indices that apply to a chosen level, a set of room numbers may be specified.
 
-# Secret Zone
+# Secrets
 
 ## The Great Wall
 
@@ -160,3 +160,5 @@ For each of the above indices that apply to a chosen level, a set of room number
 ## Home Sweet Home
 
 Good luck :)
+
+# Keys
