@@ -19,6 +19,8 @@ Each Zone file follows the following Key-Value Pair structure:
 
 For each of the above indices that apply to a chosen level, a set of room numbers may be specified.
 
+# Secret Zone
+
 ## The Great Wall
 
 ![](https://www.speedrun.com/themes/tr2/3rd.png) Starting Area -> First door
