@@ -199,8 +199,10 @@ Good luck :)
 
 ## Floating Islands
 
+* **Both Crackers**: Spawn -> Before double door
+
 ## Dragon's Lair
 
-* **Cracker**: Spawn -> Before first double door
+* **Cracker**: Spawn -> Before double door
 
 
