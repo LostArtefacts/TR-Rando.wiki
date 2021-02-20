@@ -165,6 +165,9 @@ Good luck :)
 
 ## The Great Wall
 
-Guardhouse Key Starting Area -> First door
+* Guardhouse Key Drop into water -> Second Guard Tower
 
-![](https://www.speedrun.com/themes/tr2/2nd.png) Outside Wall -> Block inside second guardhouse
+* Rusty Key Drop into water -> Second Guard Tower
+
+## Venice
+
