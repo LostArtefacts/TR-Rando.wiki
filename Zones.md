@@ -195,11 +195,27 @@ Good luck :)
 
 ## Diving Area
 
+* **Blue Key Card**:
+
+* **Red Key Card**:
+
+board thing
+
 ## 40 Fathoms
 
 ## Wreck of the Maria Doria
 
+* **Restroom Key**:
+
+* **Rusty Key**:
+
+* **Cabin Key**:
+
+* **Circuit Breaker**: After collapsible tile drop -> Engine room
+
 ## Living Quarters
+
+* **Theatre Key**:
 
 ## The Deck
 
