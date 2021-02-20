@@ -171,11 +171,27 @@ Good luck :)
 
 ## Venice
 
+* **Boathouse Key**: Anywhere except end door?
+
+* **Steel Key**: Anywhere except inside the room / End door?
+
+* **Iron Key**: Anywhere except inside the room / End door?
+
 ## Bartoli's Hideout
+
+* **Library Key**: After slope -> Before door
+
+* **Detonator Key**: After slope -> Last area
 
 ## Opera House
 
 ## Offshore Rig
+
+* **Yellow Key Card**: After spawn room -> Before yellow slot
+
+* **Red Key Card**: After spawn room -> Before red slot 
+
+* **Green Key Card**: After spawn room -> Before green slot
 
 ## Diving Area
 
@@ -199,7 +215,7 @@ Good luck :)
 
 ## Floating Islands
 
-* **Both Crackers**: Spawn -> Before double door
+* **2 Crackers**: Spawn -> Before double door
 
 ## Dragon's Lair
 
