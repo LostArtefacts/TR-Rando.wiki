@@ -165,9 +165,9 @@ Good luck :)
 
 ## The Great Wall
 
-* Guardhouse Key - Drop into water -> Second Guard Tower
+* **Guardhouse Key**: Drop into water -> Second Guard Tower
 
-* Rusty Key - Drop into water -> Second Guard Tower
+* **Rusty Key**: Drop into water -> Second Guard Tower
 
 ## Venice
 
