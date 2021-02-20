@@ -171,3 +171,36 @@ Good luck :)
 
 ## Venice
 
+## Bartoli's Hideout
+
+## Opera House
+
+## Offshore Rig
+
+## Diving Area
+
+## 40 Fathoms
+
+## Wreck of the Maria Doria
+
+## Living Quarters
+
+## The Deck
+
+## Tibetan Foothills
+
+## Barkhang Monastery
+
+## Catacombs of the Talion
+
+## Ice Palace
+
+## Temple of Xian
+
+## Floating Islands
+
+## Dragon's Lair
+
+* **Cracker**: Spawn -> Before first double door
+
+
