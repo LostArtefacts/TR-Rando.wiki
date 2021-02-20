@@ -162,3 +162,9 @@ For each of the above indices that apply to a chosen level, a set of room number
 Good luck :)
 
 # Keys
+
+## The Great Wall
+
+Guardhouse Key Starting Area -> First door
+
+![](https://www.speedrun.com/themes/tr2/2nd.png) Outside Wall -> Block inside second guardhouse
